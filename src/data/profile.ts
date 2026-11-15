@@ -104,6 +104,20 @@ export const PROJECTS: Project[] = [
     },
   },
   {
+    id: "luka-zorich",
+    hue: "var(--ember)",
+    art: "💿",
+    name: "Luka Zorich Portfolio",
+    blurb:
+      "A portfolio I built for my friend Luka Zorich, an audio artist, writer and actor. His work lives in a record crate: visitors scroll to dig through it, then inspect, flip and open each record or CD to see the piece inside.",
+    tech: ["Next.js", "Three.js", "3D / motion"],
+    link: "https://luka-zorich.vercel.app",
+    image: {
+      src: "/images/projects/luka-zorich.webp",
+      alt: "Luka Zorich's portfolio: a 3D record turning above his name on a torn orange watercolor background",
+    },
+  },
+  {
     id: "pokespire",
     hue: "var(--gilt)",
     art: "🃏",
@@ -713,6 +727,12 @@ export const PROJECT_NOTES: Record<
     summary: "Never fetched, not filtered.",
     detail:
       "A legal Q&A demo over real public court filings and SEC exhibits, set inside a fictional law firm. Permissions are enforced in the retrieval query, never left to the model, so a document from a walled-off matter is never pulled from the database. Answers carry citations, a verifier rejects invented sources, and the model's own follow-up search runs under the same scope, capped at two rounds.",
+  },
+  "luka-zorich": {
+    category: "CREATIVE WEB / FOR A FRIEND",
+    summary: "Dig through the crate.",
+    detail:
+      "I made this site to help my friend Luka show his work in one place. Ten pieces, from stage and screen acting to radio shows, audio storytelling, poetry and styling, sit in a crate as records and CDs. Browse with the arrow keys, flip one over with Space, open it with Enter, or skip to a plain index.",
   },
   pokespire: {
     category: "NATIVE / GAME DEVELOPMENT",
